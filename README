@@ -1,0 +1,38 @@
+🎰 Cassino do Borges
+Projeto de cassino no terminal feito em Python. Criado para praticar e reaprender a linguagem do zero.
+
+--------------------------
+
+🎮 Jogos disponíveis
+
+🎲 Jogo de Dado — Escolha um número de 1 a 6 e torça para acertar
+🎰 Caça-Níquel — Gire os símbolos e tente o jackpot
+🃏 Blackjack — Tente chegar mais perto de 21 do que o bot sem estourar
+
+--------------------------
+
+🛠️ Tecnologias usadas
+
+Python 3
+Biblioteca random (nativa do Python)
+
+--------------------------
+
+▶️ Como rodar
+1. Clone o repositório
+bashgit clone https://github.com/Borges/cassino-python.git
+cd cassino-python
+2. Rode o projeto
+bashpython main.py
+
+Não precisa instalar nada. O projeto usa apenas bibliotecas nativas do Python.
+
+--------------------------
+
+📁 Estrutura do projeto
+cassino-python/
+├── main.py        # inicia o jogo
+├── banco.py       # controla o saldo do jogador
+├── dado.py        # jogo de dado
+├── cacanique.py   # caça-níquel
+└── blackjack.py   # blackjack
